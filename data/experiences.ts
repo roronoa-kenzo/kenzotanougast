@@ -17,6 +17,6 @@ export const experiences: Experience[] = [
   {
     id: "estimancy",
     company: "Estimancy",
-    location: "Massy, Île-de-France",
+    location: "Massy",
   },
 ];
